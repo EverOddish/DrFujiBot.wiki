@@ -43,3 +43,17 @@ If you would like to manually back up your database, you may copy the following 
 ## What happens to my settings if I install a new version of DrFujiBot?
 
 The DrFujiBot installer will automatically make a copy of your current database at the time of installation, install the new version of DrFujiBot, then copy the database back to its proper location, and update it if necessary. This should result in a seamless transition of your settings from the old version to the new version with no extra work on your part.
+
+## Something went horribly wrong and I need to restore an older database. Is this possible?
+
+Open the Start Menu, search "Services" then scroll through the list. Find the "DrFujiBot Apache" and "DrFujiBot IRC" services, right click each one, and then Stop.
+
+Copy the backup database to the expected path (could be slightly different than below):
+
+`C:\Users\<username>\AppData\Local\DrFujiBot_Django\db.sqlite3`
+
+Go back to the Services window, right click both DrFujiBot services and then Start.
+
+## I had the Services window open during installation, or the services won't start/stop. How do I fix this?
+
+Contact @EverOddish on Twitter for a special tool that will remove the stuck services, then you can re-attempt installation.
