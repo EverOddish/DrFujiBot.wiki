@@ -6,7 +6,7 @@ Yes, you can look at the [Command Documentation](https://github.com/EverOddish/D
 
 ## When is Generation 8 (Sword & Shield) data going to be added?
 
-As soon as it becomes available, it will be added to Westwood, and a new version of DrFujiBot will be released that contains the updated Westwood data set.
+As soon as it becomes available, it will be added to [Westwood](https://github.com/EverOddish/Westwood), and a new version of DrFujiBot will be released that contains the updated Westwood data set.
 
 ## Which ROM hacks are supported?
 
