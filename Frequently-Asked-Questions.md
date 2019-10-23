@@ -22,7 +22,7 @@ The bot needs to be authorized through your signed-in Twitch account. It will no
 
 ## What if I don't want to use the bot in a Twitch channel?
 
-You can still use the bot locally on your computer. From the main admin page, click the link to the DrFujiBot web console. The bot will behave exactly the same in the browser-based command line.
+You can still use the bot locally on your computer. During installation, just skip the Twitch authorization by closing the web browser. From the main admin page, click the link to the DrFujiBot web console. The bot will behave exactly the same in the browser-based command line.
 
 ## Is the bot secure? Will it harm my computer?
 
