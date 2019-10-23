@@ -26,7 +26,9 @@ You can still use the bot locally on your computer. During installation, just sk
 
 ## Is the bot secure? Will it harm my computer?
 
-While the bot runs through a local web server, it will not be publicly available to anyone. The bot specifically only handles requests from the local machine, and is not visible to the wider Internet. The installer is not signed, so Windows will display a warning before installation. All the installer code is available in this GitHub repository, so you can look through it yourself to see that it doesn't do anything malicious. I promise that what you see in GitHub is what you get in the installer.
+While the bot runs through a local web server, it will not be publicly available to anyone. The bot specifically only handles requests from the local machine, and is not visible to the wider Internet. The IRC component will relay commands from Twitch chat to the web server, but only as permissions allow. As long as you have your command permissions set properly, no users in Twitch chat will be able to corrupt any settings if they aren't supposed to.
+
+The installer is not signed, so Windows will display a warning before installation. All the installer code is available in this GitHub repository, so you can look through it yourself to see that it doesn't do anything malicious. I promise that what you see in GitHub is what you get in the installer.
 
 ## Can I back up my database and settings?
 
