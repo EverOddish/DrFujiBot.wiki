@@ -30,6 +30,10 @@ Many commands are disabled by default. To change command permissions, from the m
 
 To stop the IRC service, navigate to the main admin page, click Settings, then IRC Service and change it to "Stopped", then click Save. To re-enable the bot, change the setting to "Running" and click Save. If you no longer want the bot on your computer, you may uninstall it as you would any other Windows program (through the Programs window and the Uninstall button).
 
+## Does the bot run all the time?
+
+Both DrFujiBot services will start automatically when your computer starts, unless the IRC Service is set to Stopped in the settings. Both services will run as long as your computer is turned on and doesn't go to sleep.
+
 ## How do you ensure no one else can use the bot in my Twitch channel?
 
 The bot needs to be authorized through your signed-in Twitch account. It will not run in a Twitch channel unless you authorize it, and you can only authorize for Twitch accounts to which you have access.
