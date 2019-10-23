@@ -78,4 +78,4 @@ Go back to the Services window, right click both DrFujiBot services and then Sta
 
 ## I had the Services window open during installation, or the services won't start/stop. How do I fix this?
 
-Contact @EverOddish on Twitter for a special tool that will remove the stuck services, then you can re-attempt installation.
+Contact [@EverOddish](https://twitter.com/EverOddish) on Twitter for a special tool that will remove the stuck services, then you can re-attempt installation.
