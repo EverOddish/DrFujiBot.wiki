@@ -2,6 +2,6 @@ DrFujiBot is a client-side Twitch chat bot that provides a command-based interfa
 
 The primary goal of DrFujiBot is to be as easy to install and use as possible. Very little configuration is required out-of-the-box, but customization is possible for advanced users.
 
-To use DrFujiBot, simply download the installer and run it. See the [command documentation](https://github.com/EverOddish/DrFujiBot/wiki/Commands) page for a list of commands.
+To use DrFujiBot, simply download the installer and run it. See the [command documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) page for a list of commands.
 
 For frequently asked questions, see the [FAQ page](https://github.com/EverOddish/DrFujiBot/wiki/Frequently-Asked-Questions).
