@@ -70,6 +70,6 @@
 * !addquote <quote>
   * Add a memorable quote to the database
 * !nuke <optional number of minutes to expiry> <phrase>
-  * This will ban a phrase, timeout all instances of the phrase in the past two minutes, and timeout any phrases in the future until the phrase has expired (if applicable)
+  * This will ban a phrase, timeout all instances of the phrase in the past five minutes, and timeout any phrases in the future until the phrase has expired (if applicable)
 * !unnuke <phrase>
   * This will remove a banned phrase
