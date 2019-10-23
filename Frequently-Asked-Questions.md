@@ -26,6 +26,10 @@ Are the services running as expected? Open the Start Menu, search "Services" the
 
 Many commands are disabled by default. To change command permissions, from the main admin page, click Commands, then select which commands you would like to change, and open the drop-down menu to choose a permission level, then click Go.
 
+## How do I define a custom command, timed message or command alias through the web interface?
+
+See the [Quick Start Guide](https://github.com/EverOddish/DrFujiBot/wiki/Quick-Start-Guide) for an explanation of how each object works.
+
 ## What if I want to stop the bot from running?
 
 To stop the IRC service, navigate to the main admin page, click Settings, then IRC Service and change it to "Stopped", then click Save. To re-enable the bot, change the setting to "Running" and click Save. If you no longer want the bot on your computer, you may uninstall it as you would any other Windows program (through the Programs window and the Uninstall button).
