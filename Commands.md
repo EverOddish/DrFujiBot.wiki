@@ -1,7 +1,8 @@
-* !commands or !drfujihelp
-  * Displays a link to this document
-* !pokemon <pokemon name>
+# Lookup Commands
+* !pokemon <pokemon>
   * Displays the name, type, stats and abilities of a specific Pokemon
+* !evolve <pokemon>
+  * Displays how to evolve the specified Pokemon (what level, what item, etc.)
 * !move <move name>
   * Displays the name, type, base power, class, accuracy, PP and description of a specific move. Also displays chance of inflicting a status condition, chance of raising/lowering a target's stat, priority, flinch, critical hit chances, and stat changes of the user
 * !ability <ability name>
@@ -22,5 +23,53 @@
   * Displays all the resistances and their severity for the specified type(s)
 * !type <attacking_type> against <defending_type1> <defending_type2_optional>
   * Displays the effectiveness of the specified attacking type against the specified defending type(s)
+* !catchrate <pokemon>
+  * Displays the numeric catch rate value (on a scale of 0-255) that describes how easy it is to catch a Pokemon
+* !expcurve <pokemon>
+  * Displays how quickly a specific Pokemon gains exp. points
+* !faster <pokemon 1> <pokemon 2>
+  * Displays which Pokemon's base speed is faster than another
+* !offense <pokemon>
+  * Displays only the offensive stats of a Pokemon (Attack, Special Attack, Speed)
+* !defense <pokemon>
+  * Displays only the defensive stats of a Pokemon (Defense, Special Defense, HP)
+* !whatis <move or ability>
+  * Searches both moves and abilities when the user is unsure which to look up
+* !grassknot <pokemon> or !lowkick <pokemon>
+  * Calculates the damage of Grass Knot or Low Kick against a specific Pokemon, based on its weight
+* !baseexp <pokemon>
+  * Displays the base amount of exp. points earned when defeating a specific Pokemon
+* !evyield <pokemon>
+  * Displays the amount of EV points earned in one or more stats when defeating a specific Pokemon
+
+# Admin commands
 * !setgame <game_name>
   * Sets the default game for which information should be queried
+* !addcom <command> <output>
+  * Add a custom command with custom output
+* !delcom <command> <output>
+  * Delete a custom command
+* !editcom <command> <output>
+  * Edit an existing custom command's output
+* !alias <existing command> <new command>
+  * Create an alias to an existing command that will have the same output as the existing command
+* !addrun <run name>
+  * Add a new run to keep track of run-specific settings (game setting, deaths, attempts)
+* !setrun <run name>
+  * Switch to an existing run to keep track of run-specific settings (game setting, deaths, attempts)
+* !riprun <run name>
+  * Mark a new attempt of an existing run
+* !rip <nickname>
+  * Keep track of the death of a Pokemon in a Nuzlocke challenge
+* !deaths
+  * Show the total death count and most recent deaths in a Nuzlocke challenge
+* !fallen
+  * Show which Pokemon received the most respects in Twitch chat upon dying in a Nuzlocke challenge
+* !quote <optional number or keyword>
+  * Show a random or specific quote that was previously added
+* !addquote <quote>
+  * Add a memorable quote to the database
+* !nuke <optional number of minutes to expiry> <phrase>
+  * This will ban a phrase, timeout all instances of the phrase in the past two minutes, and timeout any phrases in the future until the phrase has expired (if applicable)
+* !unnuke <phrase>
+  * This will remove a banned phrase
