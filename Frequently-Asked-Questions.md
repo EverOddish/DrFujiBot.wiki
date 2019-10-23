@@ -34,6 +34,10 @@ While the bot runs through a local web server, it will not be publicly available
 
 The installer is not signed, so Windows will display a warning before installation. All the installer code is available in this GitHub repository, so you can look through it yourself to see that it doesn't do anything malicious. I promise that what you see in GitHub is what you get in the installer.
 
+## Does the bot record data or use a server?
+
+The bot does store a short history of Twitch chat messages (the past five minutes) for the purpose of banning phrases or calculating respects. You must inform your viewers that this occurs, in order to comply with all local and international privacy laws. Chat history is automatically pruned and purged every five minutes. The bot does not use any server other than the official Twitch IRC servers for chat communication.
+
 ## Can I back up my database and settings?
 
 DrFujiBot will automatically back up your database once per week to the following folder:
