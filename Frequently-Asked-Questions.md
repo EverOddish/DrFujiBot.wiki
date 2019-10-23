@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+## What is the username and password for the admin site? Can anyone else access it?
+
+The username and password are "admin" and "admin". Anyone who has access to your computer can use the admin site, if they know this password. At this time, you cannot change the username and password. If there is demand for access control with a custom password, it can be added later.
+
 ## Is there a list of commands?
 
 Yes, you can look at the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) or go to the main admin page, then click Commands. You can filter built-in commands or custom commands to make it easier to distinguish the two by choosing a filter on the right.
