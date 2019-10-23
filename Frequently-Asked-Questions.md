@@ -4,6 +4,16 @@
 
 Yes, you can look at the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) or go to the main admin page, then click Commands. You can filter built-in commands or custom commands to make it easier to distinguish the two by choosing a filter on the right.
 
+## When is Generation 8 (Sword & Shield) data going to be added?
+
+As soon as it becomes available, it will be added to Westwood, and a new version of DrFujiBot will be released that contains the updated Westwood data set.
+
+## Which ROM hacks are supported?
+
+Currently, the following ROM hacks are supported:
+
+ * Emerald Kaizo
+
 ## Why isn't the bot working in Twitch chat?
 
 Did you authorize your Twitch account properly during installation? If not, the main admin page has a link to re-authorize your Twitch account.
