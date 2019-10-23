@@ -1,4 +1,5 @@
 # Quick Start Guide
+ * The username and password for the admin site is "admin" and "admin"
  * A Command defines the text that a Twitch user types to invoke a command (starting with "!")
  * DrFujiBot comes with a set of built-in Commands, and custom Commands can be defined
  * Each Command has a permission value and an optional "Simple output"
