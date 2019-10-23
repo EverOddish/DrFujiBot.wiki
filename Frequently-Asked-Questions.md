@@ -12,6 +12,10 @@ Are the services running as expected? Open the Start Menu, search "Services" the
 
 Many commands are disabled by default. To change command permissions, from the main admin page, click Commands, then select which commands you would like to change, and open the drop-down menu to choose a permission level, then click Go.
 
+## What if I want to stop the bot from running?
+
+To stop the IRC service, navigate to the main admin page, click Settings, then IRC Service and change it to "Stopped", then click Save. To re-enable the bot, change the setting to "Running" and click Save. If you no longer want the bot on your computer, you may uninstall it as you would any other Windows program (through the Programs window and the Uninstall button).
+
 ## How do you ensure no one else can use the bot in my Twitch channel?
 
 The bot needs to be authorized through your signed-in Twitch account. It will not run in a Twitch channel unless you authorize it, and you can only authorize for Twitch accounts to which you have access.
@@ -23,3 +27,17 @@ You can still use the bot locally on your computer. From the main admin page, cl
 ## Is the bot secure? Will it harm my computer?
 
 While the bot runs through a local web server, it will not be publicly available to anyone. The bot specifically only handles requests from the local machine, and is not visible to the wider Internet. The installer is not signed, so Windows will display a warning before installation. All the installer code is available in this GitHub repository, so you can look through it yourself to see that it doesn't do anything malicious. I promise that what you see in GitHub is what you get in the installer.
+
+## Can I back up my database and settings?
+
+DrFujiBot will automatically back up your database once per week to the following folder:
+
+`C:\Users\<username>\AppData\Local\DrFujiBot_Backup`
+
+If you would like to manually back up your database, you may copy the following file to any other location:
+
+`C:\Users\<username>\AppData\Local\DrFujiBot_Django\db.sqlite3`
+
+## What happens to my settings if I install a new version of DrFujiBot?
+
+The DrFujiBot installer will automatically make a copy of your current database at the time of installation, install the new version of DrFujiBot, then copy the database back to its proper location, and update it if necessary. This should result in a seamless transition of your settings from the old version to the new version with no extra work on your part.
