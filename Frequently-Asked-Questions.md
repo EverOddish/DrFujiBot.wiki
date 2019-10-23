@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+## Is there a list of commands?
+
+Yes, you can look at the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) or go to the main admin page, then click Commands. You can filter built-in commands or custom commands to make it easier to distinguish the two by choosing a filter on the right.
+
 ## Why isn't the bot working in Twitch chat?
 
 Did you authorize your Twitch account properly during installation? If not, the main admin page has a link to re-authorize your Twitch account.
