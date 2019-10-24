@@ -4,6 +4,10 @@ The primary goal of DrFujiBot is to be as easy to install and use as possible. V
 
 To use DrFujiBot, simply download the installer and run it.
 
+The latest release can be found here: https://github.com/EverOddish/DrFujiBot/releases/tag/2.0.0_preview_version
+
+Please note that this is a preview release, and may still have bugs.
+
 See the [Quick Start Guide](https://github.com/EverOddish/DrFujiBot/wiki/Quick-Start-Guide) for an explanation of concepts.
 
 See the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) page for a list of commands.
