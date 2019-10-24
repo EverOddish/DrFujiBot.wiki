@@ -8,6 +8,8 @@ The latest release can be found here: https://github.com/EverOddish/DrFujiBot/re
 
 Please note that this is a preview release, and may still have bugs.
 
+Once DrFujiBot is installed, you may launch the web interface from the Start Menu. The default username and password are "admin" and "admin".
+
 See the [Quick Start Guide](https://github.com/EverOddish/DrFujiBot/wiki/Quick-Start-Guide) for an explanation of concepts.
 
 See the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) page for a list of commands.
