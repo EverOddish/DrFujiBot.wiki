@@ -87,3 +87,7 @@ Go back to the Services window, right click both DrFujiBot services and then Sta
 ## I had the Services window open during installation, or the services won't start/stop. How do I fix this?
 
 Contact [@EverOddish](https://twitter.com/EverOddish) on Twitter for a special tool that will remove the stuck services, then you can re-attempt installation.
+
+## Will DrFujiBot work on any platforms other than Windows?
+
+The Windows installer is meant to make the bot as easy to run as possible. However, because the bot is written in Python, it can run on Linux and macOS as well. Using a non-Windows platform will require some extra steps. Contact [EverOddish](https://twitter.com/EverOddish) for help.
