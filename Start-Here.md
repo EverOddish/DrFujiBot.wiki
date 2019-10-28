@@ -4,9 +4,7 @@ The primary goal of DrFujiBot is to be as easy to install and use as possible. V
 
 To use DrFujiBot, simply download the installer and run it.
 
-The latest release can be found here: https://github.com/EverOddish/DrFujiBot/releases/tag/2.0.0_preview_version
-
-Please note that this is a preview release, and may still have bugs.
+The latest release can be found here: https://github.com/EverOddish/DrFujiBot/releases/tag/2.0.0
 
 Once DrFujiBot is installed, you may launch the web interface from the Start Menu. The default username and password are "admin" and "admin".
 
