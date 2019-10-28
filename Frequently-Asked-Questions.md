@@ -16,7 +16,8 @@ As soon as it becomes available, it will be added to [Westwood](https://github.c
 
 Currently, the following ROM hacks are supported:
 
- * Emerald Kaizo
+ * Blaze Black/Volt White by Drayano
+ * Emerald Kaizo by SinisterHoodedFigure
 
 ## Why isn't the bot working in Twitch chat?
 
