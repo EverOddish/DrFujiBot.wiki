@@ -8,9 +8,9 @@ The username and password are "admin" and "admin". Anyone who has access to your
 
 Yes, you can look at the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) or go to the main admin page, then click Commands. You can filter built-in commands or custom commands to make it easier to distinguish the two by choosing a filter on the right.
 
-## When is Generation 8 (Sword & Shield) data going to be added?
+## Is Generation 8 (Pokemon Sword & Pokemon Shield) supported?
 
-As soon as it becomes available, it will be added to [Westwood](https://github.com/EverOddish/Westwood), and a new version of DrFujiBot will be released that contains the updated Westwood data set.
+Yes!
 
 ## Which ROM hacks are supported?
 
