@@ -27,6 +27,8 @@ Is the "IRC Service" setting in the admin site set to "Running"? From the main a
 
 Are the services running as expected? Open the Start Menu, search "Services" then scroll through the list to see if "DrFujiBot Apache" and "DrFujiBot IRC" are both running.
 
+If there are still problems, try re-authorizing Twitch from the main dashboard page, or stop and start the IRC Service in Settings.
+
 ## Why aren't specific commands working?
 
 Many commands are disabled by default. To change command permissions, from the main admin page, click Commands, then select which commands you would like to change, and open the drop-down menu to choose a permission level, then click Go.
