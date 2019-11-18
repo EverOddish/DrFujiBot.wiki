@@ -17,9 +17,9 @@
   * Displays all TM moves that a specific Pokemon can learn
 * !does <pokemon> learn <move>
   * Displays whether a specific Pokemon can learn a specific move, and if so, how the move is learned and if applicable, which level
-* !weak <type1> <type2_optional>
-  * Displays all the weaknesses and their severity for the specified type(s)
-* !resist <type>
+* !weak <type1> <type2_optional> OR <pokemon name>
+  * Displays all the weaknesses and their severity for the specified type(s) or Pokemon
+* !resist <type1> <type2_optional> OR <pokemon name>
   * Displays all the resistances and their severity for the specified type(s)
 * !type <attacking_type> against <defending_type1> <defending_type2_optional>
   * Displays the effectiveness of the specified attacking type against the specified defending type(s)
@@ -73,3 +73,5 @@
   * This will ban a phrase, timeout all instances of the phrase in the past five minutes, and timeout any phrases in the future until the phrase has expired (if applicable)
 * !unnuke <phrase>
   * This will remove a banned phrase
+* !uptime
+  * Shows how long the stream has been live (with a 5-minute grace period for disconnects)
