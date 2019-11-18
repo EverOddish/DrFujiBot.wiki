@@ -33,6 +33,8 @@ If there are still problems, try re-authorizing Twitch from the main dashboard p
 
 Many commands are disabled by default. To change command permissions, from the main admin page, click Commands, then select which commands you would like to change, and open the drop-down menu to choose a permission level, then click Go.
 
+A warning is displayed for commands that are enabled but fail a permissions check. A warning is not displayed for commands that are disabled, as they may conflict with commands from other bots and should not cause spam.
+
 ## How do I define a custom command, timed message or command alias through the web interface?
 
 See the [Quick Start Guide](https://github.com/EverOddish/DrFujiBot/wiki/Quick-Start-Guide) for an explanation of how each object works.
