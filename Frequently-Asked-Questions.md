@@ -97,6 +97,6 @@ Contact [@EverOddish](https://twitter.com/EverOddish) on Twitter for a special t
 
 The Windows installer is meant to make the bot as easy to run as possible. However, because the bot is written in Python, it can run on Linux and macOS as well. Using a non-Windows platform will require some extra steps. Contact [EverOddish](https://twitter.com/EverOddish) for help.
 
-# What do I do if my anti-virus prevents the bot from working?
+## What do I do if my anti-virus prevents the bot from working?
 
 You can try Google searching for steps on how to allow specific programs for your anti-virus. Aside from that, there isn't much I can do to make the bot work with every anti-virus on the market. Anti-virus software is designed to prevent other software from running, so there usually isn't anything that I can do to help.
