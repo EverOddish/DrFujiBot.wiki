@@ -59,6 +59,8 @@
   * Switch to an existing run to keep track of run-specific settings (game setting, deaths, attempts)
 * !riprun <run name>
   * Mark a new attempt of an existing run
+* !listruns
+  * Display all existing runs
 * !rip <nickname>
   * Keep track of the death of a Pokemon in a Nuzlocke challenge
 * !deaths
@@ -75,3 +77,26 @@
   * This will remove a banned phrase
 * !uptime
   * Shows how long the stream has been live (with a 5-minute grace period for disconnects)
+
+# Betting Commands
+
+* !open/!event <event name> <coin amount>
+  * Open a betting event with a specified coin reward to be split between winners
+* !close <event name>
+  * Stop accepting bets for an event
+* !resolve <event name> <result>
+  * Resolve an event and distribute winnings
+* !unresolve <event name>
+  * Undo the results of a !resolve command
+* !cancel <event name>
+  * Cancel a betting event
+* !bet <guess>
+  * Bet on an open event with a specified guess
+* !daily
+  * Receive a random coin bonus between 0 and 100 coins. There is a 1 in 16 chance of a critical hit to double the coins.
+* !balance/!coins
+  * Display the coin balance of the user
+* !leaderboard
+  * Display the top ten coin leaders
+!resetcoins
+  * Reset all coin balances to zero. Must be used twice to confirm.
