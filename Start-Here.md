@@ -6,7 +6,7 @@ To use DrFujiBot, simply download the installer and run it.
 
 Microsoft .NET Framework 4.6.1 is required, which can be found here: https://www.microsoft.com/en-us/download/details.aspx?id=49982
 
-The latest release can be found here: https://github.com/EverOddish/DrFujiBot/releases
+The latest DrFujiBot release can be found here: https://github.com/EverOddish/DrFujiBot/releases
 
 Once DrFujiBot is installed, you may launch the web interface from the Start Menu. The default username and password are "admin" and "admin".
 
