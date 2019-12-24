@@ -25,7 +25,7 @@ Did you authorize your Twitch account properly during installation? If not, the 
 
 Is the "IRC Service" setting in the admin site set to "Running"? From the main admin page, click Settings, then IRC Service and change it to "Running" if needed, then click Save.
 
-Are the services running as expected? Open the Start Menu, search "Services" then scroll through the list to see if "DrFujiBot Apache" and "DrFujiBot IRC" are both running.
+Are the services running as expected? Open the Start Menu, search "Services" then scroll through the list to see if "DrFujiBot Apache" and "DrFujiBot Twitch" are both running.
 
 If there are still problems, try re-authorizing Twitch from the main dashboard page, or stop and start the IRC Service in Settings.
 
