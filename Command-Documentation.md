@@ -41,6 +41,16 @@
   * Displays the base amount of exp. points earned when defeating a specific Pokemon
 * !evyield \<pokemon\>
   * Displays the amount of EV points earned in one or more stats when defeating a specific Pokemon
+* !speed \<pokemon\> \<level\>
+  * Calculate the Speed stat of a specific Pokemon at a specific level
+* !speedev \<optional "scarfed" or "choice scarf"\> \<optional "beneficial"\> \<pokemon\>
+  * Calculate the number of Speed EVs required to out-speed specific opponents, optionally taking into account a beneficial Speed nature and/or Choice Scarf. Examples:
+  * !speedev obstagoon
+  * !speedev beneficial obstagoon
+  * !speedev scarfed obstagoon
+  * !speedev choice scarf obstagoon
+  * !speedev beneficial scarfed obstagoon
+  * !speedev beneficial choice scarf obstagoon
 
 # Admin commands
 * !setgame \<game_name\>
