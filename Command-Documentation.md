@@ -77,6 +77,12 @@
   * This will remove a banned phrase
 * !uptime
   * Shows how long the stream has been live (with a 5-minute grace period for disconnects)
+* !debug
+  * Shows the current version of DrFujiBot and other debug information
+* !afflict \<nickname\>
+  * Randomly assigns an affliction to a Pokemon. If the Pokemon already exists, a second affliction is randomly assigned.
+* !check \<nickname\>
+  * Displays all afflictions for the specified Pokemon
 
 # Betting Commands
 
