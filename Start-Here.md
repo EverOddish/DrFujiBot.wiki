@@ -15,3 +15,5 @@ See the [Quick Start Guide](https://github.com/EverOddish/DrFujiBot/wiki/Quick-S
 See the [Command Documentation](https://github.com/EverOddish/DrFujiBot/wiki/Command-Documentation) page for a list of commands.
 
 For frequently asked questions, see the [FAQ page](https://github.com/EverOddish/DrFujiBot/wiki/Frequently-Asked-Questions).
+
+For a video tutorial on how to install and configure DrFujiBot, click here: https://www.youtube.com/watch?v=RpodMadvnkA
