@@ -51,6 +51,8 @@
   * !speedev choice scarf obstagoon
   * !speedev beneficial scarfed obstagoon
   * !speedev beneficial choice scarf obstagoon
+* !tm \<move\> or !hm \<move\>
+  * Displays the TM/HM number and location of the specified move in the current game
 
 # Admin commands
 * !setgame \<game_name\>
