@@ -10,7 +10,7 @@ Yes, you can look at the [Command Documentation](https://github.com/EverOddish/D
 
 ## Is Generation 8 (Pokemon Sword & Pokemon Shield) supported?
 
-Yes!
+Yes! (including the Isle of Armor expansion)
 
 ## Which ROM hacks are supported?
 
