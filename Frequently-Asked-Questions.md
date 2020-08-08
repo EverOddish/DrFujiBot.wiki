@@ -17,6 +17,7 @@ Yes!
 Currently, the following ROM hacks are supported:
 
  * Blaze Black/Volt White by Drayano
+ * Renegade Platinum by Drayano
  * Emerald Kaizo by SinisterHoodedFigure
 
 ## Why isn't the bot working in Twitch chat?
