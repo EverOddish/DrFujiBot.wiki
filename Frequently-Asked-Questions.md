@@ -86,7 +86,7 @@ Open the Start Menu, search "Services" then scroll through the list. Find the "D
 
 Copy the backup database to the expected path (could be slightly different than below):
 
-`C:\Users\<username>\AppData\Local\DrFujiBot_Django\db.sqlite3`
+`C:\Users\<username>\AppData\Local\DrFujiBot\DrFujiBot_Django\db.sqlite3`
 
 Go back to the Services window, right click both DrFujiBot services and then Start.
 
@@ -101,3 +101,13 @@ The Windows installer is meant to make the bot as easy to run as possible. Howev
 ## What do I do if my anti-virus prevents the bot from working?
 
 You can try Google searching for steps on how to allow specific programs for your anti-virus. Aside from that, there isn't much I can do to make the bot work with every anti-virus on the market. Anti-virus software is designed to prevent other software from running, so there usually isn't anything that I can do to help.
+
+## I'm reformatting my computer. How do I back up my database?
+
+Copy this file to a USB memory stick or somewhere else:
+
+`C:\Users\<username>\AppData\Local\DrFujiBot\DrFujiBot_Django\db.sqlite3`
+
+(Your path may be slightly different, if you chose a non-default install location.)
+
+Once you've reformatted your computer, restore that file to the same location, then run the latest DrFujiBot installer.
