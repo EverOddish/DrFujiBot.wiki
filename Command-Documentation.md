@@ -116,5 +116,5 @@
   * Display the coin balance of the user
 * !leaderboard
   * Display the top ten coin leaders
-!resetcoins
+* !resetcoins
   * Reset all coin balances to zero. Must be used twice to confirm.
