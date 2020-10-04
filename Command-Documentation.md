@@ -95,6 +95,12 @@
   * Randomly assigns an affliction to a Pokemon. If the Pokemon already exists, a second affliction is randomly assigned.
 * !check \<nickname\>
   * Displays all afflictions for the specified Pokemon
+* !pickegg
+  * Randomly chooses an egg number and displays the corresponding box, row and column numbers
+* !useegg \<egg number\>
+  * Mark a specific egg number as already used
+* !reseteggs \<total number of eggs\>
+  * Clear the list of used eggs and set the total number of eggs
 
 # Betting Commands
 
@@ -118,3 +124,5 @@
   * Display the top ten coin leaders
 * !resetcoins
   * Reset all coin balances to zero. Must be used twice to confirm.
+* !userbalance
+  * Display the coin balance of a specific user
