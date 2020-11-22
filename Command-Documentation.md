@@ -101,6 +101,8 @@
   * Mark a specific egg number as already used
 * !reseteggs \<total number of eggs\>
   * Clear the list of used eggs and set the total number of eggs
+* !setslot \<slot number\> \<filename, usually the name of a Pokemon\>
+  * Copy the specified sprite file to the specified slot file. For example, copy pikachu.png to p1.png
 
 # Betting Commands
 
