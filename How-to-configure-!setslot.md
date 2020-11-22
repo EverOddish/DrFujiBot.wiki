@@ -11,4 +11,4 @@ To configure the !setslot command:
 
 For example, "!setslot 3 pikachu" will copy pikachu.png to p3.png
 
-Security consideration: Directory traversal is explicitly denied. This means that you cannot do "!setslot 1 ..\..\private_file.png" because the relative path will be detected and denied, in order to prevent private files from being displayed in an OBS stream.
+Security consideration: Directory traversal is explicitly denied. This means that you cannot do "!setslot 1 ..\\..\\private_file.png" because the relative path will be detected and denied, in order to prevent private files from being displayed in an OBS stream.
