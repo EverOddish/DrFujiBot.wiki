@@ -56,7 +56,7 @@
 
 # Admin commands
 * !setgame \<game_name\>
-  * Sets the default game for which information should be queried
+  * Sets the default game for which information should be queried. Also accepts "national dex" mode, to query data regardless of whether a Pokemon is present in a specific game.
 * !addcom \<command\> \<output\>
   * Add a custom command with custom output
 * !delcom \<command\> \<output\>
