@@ -12,6 +12,10 @@ Yes, you can look at the [Command Documentation](https://github.com/EverOddish/D
 
 Yes! (including the Isle of Armor expansion)
 
+## Is there a National Dex mode to query data without worrying about which game a Pokemon appears in?
+
+Yes! Execute the command "!setgame national dex" or change the Current Game in the Settings page on the dashboard.
+
 ## Which ROM hacks are supported?
 
 Currently, the following ROM hacks are supported:
