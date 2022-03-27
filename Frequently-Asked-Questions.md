@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+## How do I open the DrFujiBot web dashboard?
+
+The installer should place an entry in the Start Menu for DrFujiBot, which you can click to open the web dashboard. If for some reason you can't find the shortcut, you can open your favourite web browser and navigate to http://localhost:41945/admin/
+
 ## What is the username and password for the admin site? Can anyone else access it?
 
 The username and password are "admin" and "admin". Anyone who has access to your computer can use the admin site, if they know this password. At this time, you cannot change the username and password. If there is demand for access control with a custom password, it can be added later.
