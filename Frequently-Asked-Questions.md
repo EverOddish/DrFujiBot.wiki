@@ -78,11 +78,11 @@ The bot does store a short history of Twitch chat messages (the past five minute
 
 DrFujiBot will automatically back up your database once per week to the following folder:
 
-`C:\Users\<username>\AppData\Local\DrFujiBot_Backup`
+`C:\Users\<username>\AppData\Local\Programs\DrFujiBot_Backup`
 
 If you would like to manually back up your database, you may copy the following file to any other location:
 
-`C:\Users\<username>\AppData\Local\DrFujiBot_Django\db.sqlite3`
+`C:\Users\<username>\AppData\Local\Programs\DrFujiBot_Django\db.sqlite3`
 
 ## What happens to my settings if I install a new version of DrFujiBot?
 
@@ -94,7 +94,7 @@ Open the Start Menu, search "Services" then scroll through the list. Find the "D
 
 Copy the backup database to the expected path (could be slightly different than below):
 
-`C:\Users\<username>\AppData\Local\DrFujiBot\DrFujiBot_Django\db.sqlite3`
+`C:\Users\<username>\AppData\Local\Programs\DrFujiBot\DrFujiBot_Django\db.sqlite3`
 
 Go back to the Services window, right click both DrFujiBot services and then Start.
 
@@ -114,7 +114,7 @@ You can try Google searching for steps on how to allow specific programs for you
 
 Copy this file to a USB memory stick or somewhere else:
 
-`C:\Users\<username>\AppData\Local\DrFujiBot\DrFujiBot_Django\db.sqlite3`
+`C:\Users\<username>\AppData\Local\Programs\DrFujiBot\DrFujiBot_Django\db.sqlite3`
 
 (Your path may be slightly different, if you chose a non-default install location.)
 
