@@ -32,7 +32,7 @@ Yes, because no one else will have access to your token or be able to impersonat
 
 ## Why can't you just tell everyone to un-mod DrFujiBot and leave it accessible to everyone?
 
-Because even without moderator powers, someone could abuse the DrFujiBot account by posting messages in Twitch chat that are against Twitch terms of service, and get the DrFujiBot account banned.
+Because even without moderator powers, someone could abuse the DrFujiBot account by posting messages in Twitch chat that are against Twitch terms of service, and get the DrFujiBot account banned, at which point no one could use DrFujiBot's account.
 
 ## Why does PokemonChallenges get to keep using the DrFujiBot account in his channel?
 
