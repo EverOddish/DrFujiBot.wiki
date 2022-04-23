@@ -47,3 +47,7 @@ I could add encryption, but the encryption key will still need to exist somewher
 ## Why don't you host a server for everyone like you did for DrFujiBot 1.0?
 
 Because I don't want to, and because I don't have spare time to maintain it. The whole reason for the DrFujiBot 2.0 re-write was to get away from that.
+
+## Can I ask a different question?
+
+Sure, you can reach out to me on Twitter at https://twitter.com/drfujibot
