@@ -36,7 +36,7 @@ Because even without moderator powers, someone could abuse the DrFujiBot account
 
 ## Why does PokemonChallenges get to keep using the DrFujiBot account in his channel?
 
-Jan pays someone to maintain a server that hosts a special version of DrFujiBot instead of running it on his own computer. This allows all of Jan's moderators to access the shared dashboard and configuration. Since his Twitch channel is large and I've known him for a long time, I'm happy to allow him to continue to use DrFujiBot with a new token that is kept safe on the server.
+Jan pays someone to maintain a server that hosts a special version of DrFujiBot instead of running it on his own computer. This allows all of Jan's moderators to access the shared dashboard and configuration. Since his Twitch channel is large and I've known him for a long time, I'm happy to allow him to continue to use DrFujiBot with a new token that is kept safe on his server.
 
 ## Can I do the same thing? Host my own server and use the DrFujiBot account?
 
