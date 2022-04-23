@@ -12,6 +12,8 @@ In the past few weeks, a user contacted me and rightfully brought this security 
 
 Now that the cat is out of the bag, I no longer believe that it's safe to leave DrFujiBot's Twitch token hidden inside the software. That is why I am now requiring that users of DrFujiBot provide their own Twitch account, and can no longer use the DrFujiBot account. I will allow the DrFujiBot token to continue to be used for one more week, and then revoke the token so that it cannot be used by anyone. I recommend that you use this time to create your own Twitch account and set it up with DrFujiBot 2.1.0 before the DrFujiBot token is revoked. If abuse escalates in any way, I will revoke the token immediately.
 
+I apologize to anyone directly affected by this security issue for stress caused, and I hope that you will continue to use the software in the future, if you so choose.
+
 # Questions and Answers
 
 ## What do I need to do?
@@ -41,3 +43,7 @@ Yes, you can host your own server and go through all the extra steps if you want
 ## Can't you encrypt the token or implement some other technical solution?
 
 I could add encryption, but the encryption key will still need to exist somewhere accessible, and the token will still be decrypted and used at some point on your computer. If you're smart enough, you can always figure out where the token is hiding. I could store the token on a server and have users request it, instead of storing the token locally on the user's computer, but again, the token will be visible somewhere at some point on your computer and could be intercepted. Microsoft's [Trusted Platform Module technology](https://docs.microsoft.com/en-us/windows/security/information-protection/tpm/trusted-platform-module-overview) would be able to safely store a token, but not everyone's computer has that technology, and it would be a lot of work to implement. The bottom line is, a token is never safe when it's on someone's computer. I don't want to play the cat-and-mouse game of hide-the-token, only to have to hide it better each time someone finds it.
+
+## Why don't you host a server for everyone like you did for DrFujiBot 1.0?
+
+Because I don't want to, and because I don't have spare time to maintain it. The whole reason for the DrFujiBot 2.0 re-write was to get away from that.
