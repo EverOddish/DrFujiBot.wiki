@@ -18,7 +18,9 @@ I apologize to anyone directly affected by this security issue for stress caused
 
 ## What do I need to do?
 
-Log in to any new or existing Twitch account at https://twitch.tv that you want the bot to run as. Next, run the DrFujiBot 2.1.0 installer. When the installer asks if you want to authorize your Twitch account, make sure the box is checked and click through the prompts to complete installation. If you don't want to use DrFujiBot with Twitch, uncheck the box and use the web console.
+If you currently have DrFujiBot in your chat, make sure to immediately un-mod the account with the `/unmod DrFujiBot` command.
+
+Next, log in to any new or existing Twitch account at https://twitch.tv that you want the bot to run as. Next, run the DrFujiBot 2.1.0 installer. When the installer asks if you want to authorize your Twitch account, make sure the box is checked and click through the prompts to complete installation. If you don't want to use DrFujiBot with Twitch, uncheck the box and use the web console.
 
 ## Will my Twitch account token be safe?
 
