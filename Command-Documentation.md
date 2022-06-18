@@ -69,7 +69,7 @@
   * Add a new run to keep track of run-specific settings (game setting, deaths, attempts)
 * !setrun \<run name\>
   * Switch to an existing run to keep track of run-specific settings (game setting, deaths, attempts)
-* !riprun \<run name\>
+* !riprun \<reason for ending\>
   * Mark a new attempt of an existing run
 * !listruns
   * Display all existing runs
