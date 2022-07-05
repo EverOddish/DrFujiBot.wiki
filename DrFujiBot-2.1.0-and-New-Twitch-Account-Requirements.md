@@ -8,9 +8,9 @@ Since the beginning of DrFujiBot 2.0.0 (released in 2019), the Twitch authorizat
 
 This is obviously a security concern, but it was a conscious decision on my part, because I wanted to make DrFujiBot as easy to use as possible. It meant that users could have the DrFujiBot Twitch account answer commands in their Twitch chat without any other configuration needed. And it meant that I no longer needed to run a server for DrFujiBot (which is where the token was kept safely in DrFujiBot 1.0). My hope was that no one would go looking for the token, and that no one would abuse it.
 
-In the past few weeks, a user by the name of Minecool contacted me and rightfully brought this security concern to my attention. I asked if they had seen any abuse, to which they replied no. I contacted a few streamers to let them know that having DrFujiBot as a moderator could present a risk, and took no further action. After some time passed, Minecool wrote their own Twitch bot to impersonate DrFujiBot and demonstrated the risks in channels where DrFujiBot was a moderator by having their bot (acting as DrFujiBot) ban another Twitch account. This caused several streamers to be concerned, some of which contacted me directly about the problem.
+In April 2022, a user by the name of Minecool contacted me and rightfully brought this security concern to my attention. I asked if they had seen any abuse, to which they replied no. I contacted a few streamers to let them know that having DrFujiBot as a moderator could present a risk, and took no further action. After some time passed, Minecool wrote their own Twitch bot to impersonate DrFujiBot and demonstrated the risks in channels where DrFujiBot was a moderator by having their bot (acting as DrFujiBot) ban another Twitch account. This caused several streamers to be concerned, some of which contacted me directly about the problem.
 
-Now that the cat is out of the bag, I no longer believe that it's safe to leave DrFujiBot's Twitch token hidden inside the software. That is why I am now requiring that users of DrFujiBot provide their own Twitch account, and can no longer use the DrFujiBot account. I will allow the DrFujiBot token to continue to be used for one more week, and then revoke the token so that it cannot be used by anyone. I recommend that you use this time to create your own Twitch account and set it up with DrFujiBot 2.1.0 before the DrFujiBot token is revoked. If abuse escalates in any way, I will revoke the token immediately.
+Now that the cat is out of the bag, I no longer believe that it's safe to leave DrFujiBot's Twitch token hidden inside the software. That is why I am now requiring that users of DrFujiBot provide their own Twitch account, and can no longer use the DrFujiBot account. The DrFujiBot token has been revoked, so that it cannot be used by anyone.
 
 I apologize to anyone directly affected by this security issue for stress caused, and I hope that you will continue to use the software in the future, if you so choose.
 
@@ -18,9 +18,7 @@ I apologize to anyone directly affected by this security issue for stress caused
 
 ## What do I need to do?
 
-If you currently have DrFujiBot in your chat, make sure to immediately un-mod the account with the `/unmod DrFujiBot` command.
-
-Next, log in to any new or existing Twitch account at https://twitch.tv that you want the bot to run as. [Download](https://github.com/EverOddish/DrFujiBot/releases/tag/v2.1.1) and run the DrFujiBot 2.1.1 installer. Once installation completes, follow the instructions on the main page of the administration website to complete authorization of your Twitch account.
+Log in to any new or existing Twitch account at https://twitch.tv that you want the bot to run as. [Download](https://github.com/EverOddish/DrFujiBot/releases/tag/v2.1.1) and run the DrFujiBot 2.1.1 installer. Once installation completes, follow the instructions on the main page of the administration website to complete authorization of your Twitch account.
 
 ## Will my Twitch account token be safe?
 
@@ -48,7 +46,7 @@ I could add encryption, but the encryption key will still need to exist somewher
 
 ## Why don't you host a server for everyone like you did for DrFujiBot 1.0?
 
-Because I don't want to, and because I don't have spare time to maintain it. The whole reason for the DrFujiBot 2.0 re-write was to get away from that.
+Because I would rather not, and because I don't have spare time to maintain it. The whole reason for the DrFujiBot 2.0 re-write was to get away from hosting servers for people.
 
 ## Can I ask a different question?
 
