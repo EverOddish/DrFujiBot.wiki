@@ -25,8 +25,11 @@ Yes! Execute the command "!setgame national dex" or change the Current Game in t
 Currently, the following ROM hacks are supported:
 
  * Blaze Black/Volt White by Drayano
+ * Blaze Black 2/Volt White 2 by Drayano
+ * Blaze Black 2 Redux/Volt White 2 Redux by AphexCubed
  * Renegade Platinum by Drayano
  * Emerald Kaizo by SinisterHoodedFigure
+ * Crystal Kaizo+ by luapmail and toxicenduser
 
 ## Why isn't the bot working in Twitch chat?
 
