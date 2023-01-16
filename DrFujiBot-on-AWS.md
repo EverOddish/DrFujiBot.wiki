@@ -48,3 +48,10 @@
 - Platform version: Latest
 - Application type: Service
 - Desired tasks: 1
+
+## Database migration
+
+Need to add an inbound rule on the Elastic Beanstalk security group to allow the IP address from which you run `psql`
+
+- `pg_dump -U drfujibot -h localhost -f /home/everoddish/fuji_backup/drfujibot2.sql drfujibot`
+- `psql --host=<instance>.us-east-2.rds.amazonaws.com --port=5432 --username=drfujibot --dbname=ebdb --password < ~/fuji_backup/drfujibot2.sql`
